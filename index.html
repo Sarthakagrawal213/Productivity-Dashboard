@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="5th.jpg" type="image/x-icon">
+</head>
+<body>
+    <div id="main">
+        <nav>
+            <button class="theme">Change Theme</button>
+            <h1 class="pro">Productivity Dashboard</h1>
+            <h2 class="date">20 April 2025</h2>
+            <h1 class="head"></h1>
+            <h2 class="city">Delhi</h2>
+            <div id="righthead">
+                <h2 class="temp">32&#8451;</h2>
+                <h2 class="wea">Sunny</h2>
+                <h5 class="prec">Precipitation: 35%</h5>
+                <h5 class="humid">Humidity: 49%</h5>
+                <h5 class="wind">wind: 10km/h</h5>
+            </div>
+
+        </nav>
+        <section class="allelems">
+            <div id="elems">
+                <h1 class="he">To Do List</h1>
+                <img class="i" src="1st.jpg" alt="">
+            </div>
+            <div id="elems">
+                <h1 class="he d">Daily Planner</h1>
+                <img class="i" src="2nd.jpg" alt="">
+            </div>
+            <div id="elems">
+                <h1 class="he">Motivation</h1>
+                <img class="i" src="3rd.jpg" alt="">
+            </div>
+            <div id="elems">
+                <h1 class="he df">Pomodoro Timer</h1>
+                <img class="i" src="4th.jpg" alt="">
+            </div>
+           
+        </section>
+
+    </div>
+    <div class="allpages To">
+        <h1 class="tohead">Your Personalised Task List</h1>
+        <button class="Back">Back</button>
+        <div id="center">
+            <div id="left">
+                <form action="">
+                    <input type="text" id="taskInput" placeholder="Enter a new task">
+                    <textarea  id="details" placeholder="Enter Details"></textarea>
+                    <input type="checkbox" class="ch" name="" id="check">
+                    <label for="check">Mark as Important</label>
+                    <button type="button" id="addTaskButton">Add Task</button>
+                    
+                </form>
+            </div>
+            <div id="right">
+                <div id="tasklist" class="true">
+                    <h1 id="taskhead">Study at 6:00 am </h1>
+                    <button class="imp">Imp</button>
+                    <button class="taskb">Mark as Completed</button>
+                </div>
+                <div id="tasklist" class="true">
+                    <h1 id="taskhead">Exercise at 12:00 pm </h1>
+                    <button class="imp">Imp</button>
+                    <button class="taskb">Mark as Completed</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="allpages daily">
+        <h1>Daily Planner</h1>
+        <button class="Back">Back</button>
+        <div id="centerdiv">
+            <div id="time">
+                <h2>6:00-7:00</h2>
+                <input type="text" id="write" placeholder="Enter Task">
+            </div>
+            
+        </div>
+    </div>
+    <div class="allpages moti">
+        <h1 class="motivate">Motivation</h1>
+        <button class="Back">Back</button>
+        <div id="quotebox">
+            <h1>Quote of the Day</h1>
+            <h2 id="quote">"The future belongs to those who believe in the beauty of their dreams." - Eleanor Roosevelt</h2>
+            </div>
+            <div id="i"></div>
+            
+    </div>
+    <div class="allpages pomo">
+        <h1 class="po">Pomodoro Timer</h1>
+        <button class="Back">Back</button>
+        <div id="work">Work Session</div>
+        <div id="timediv">
+            <h1 id="timer">25:00</h1>
+            <button id="startStopbutton">Start</button>
+            <button id="pausebutton">Pause</button>
+            <button id="resetbutton">Reset</button>
+        </div>
+    </div>
+    <div class="allpages">
+        <h1>Daily Goals</h1>
+        <button class="Back">Back</button>
+    </div>
+ <script src="script.js"></script> 
+</body>
+</html>
